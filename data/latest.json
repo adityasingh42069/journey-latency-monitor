@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-29T19:53:47.541Z",
+  "capturedAt": "2026-11-30T02:24:58.432Z",
   "windowMinutes": 1440,
   "clients": [
     {
@@ -13,7 +13,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@onepercentclub",
-          "generatedAt": "2026-11-29T19:53:49.016904465Z",
+          "generatedAt": "2026-11-30T02:25:00.254068707Z",
           "data": {
             "summary": {
               "byTransition": [
@@ -718,7 +718,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@onepercentclub",
-          "generatedAt": "2026-11-29T19:53:49.024973854Z",
+          "generatedAt": "2026-11-30T02:25:00.100351683Z",
           "data": {
             "summary": {
               "byAnalyticsCallbackType": []
@@ -732,7 +732,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@onepercentclub",
-          "generatedAt": "2026-11-29T19:53:48.981939839Z",
+          "generatedAt": "2026-11-30T02:25:00.094445774Z",
           "data": {
             "summary": {
               "byWebhookType": []
@@ -746,7 +746,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@onepercentclub",
-          "generatedAt": "2026-11-29T19:53:48.969041450Z",
+          "generatedAt": "2026-11-30T02:25:01.020250457Z",
           "data": {
             "summary": {
               "byTransition": []
@@ -760,7 +760,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@onepercentclub",
-          "generatedAt": "2026-11-29T19:53:49.058972231Z",
+          "generatedAt": "2026-11-30T02:25:00.109231912Z",
           "data": {
             "items": [],
             "count": 0
@@ -796,7 +796,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@paytmmoneypfm",
-          "generatedAt": "2026-11-29T19:53:50.576733211Z",
+          "generatedAt": "2026-11-30T02:25:03.008043689Z",
           "data": {
             "summary": {
               "byTransition": []
@@ -810,7 +810,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@paytmmoneypfm",
-          "generatedAt": "2026-11-29T19:53:50.519019937Z",
+          "generatedAt": "2026-11-30T02:25:03.663513080Z",
           "data": {
             "summary": {
               "byAnalyticsCallbackType": []
@@ -824,7 +824,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@paytmmoneypfm",
-          "generatedAt": "2026-11-29T19:53:50.553623584Z",
+          "generatedAt": "2026-11-30T02:25:02.792102321Z",
           "data": {
             "summary": {
               "byWebhookType": []
@@ -838,7 +838,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@paytmmoneypfm",
-          "generatedAt": "2026-11-29T19:53:50.423422487Z",
+          "generatedAt": "2026-11-30T02:25:02.785331522Z",
           "data": {
             "summary": {
               "byTransition": []
@@ -852,7 +852,7 @@
           "ok": true,
           "status": 200,
           "tenantId": "fiulive@paytmmoneypfm",
-          "generatedAt": "2026-11-29T19:53:49.819522791Z",
+          "generatedAt": "2026-11-30T02:25:03.641627652Z",
           "data": {
             "items": [],
             "count": 0
